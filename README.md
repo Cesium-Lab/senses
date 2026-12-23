@@ -2,8 +2,6 @@
 
 DSP, audio analysis, computer vision, sensor characterization, and perception.
 
-Has `core` as a dependency.
-
 ```
 python/src/cesium/senses/dsp/
   filters.py          LPF
